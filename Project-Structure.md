@@ -15,9 +15,9 @@ The Core project contains all the interfaces and base implementations for the MP
 
 The Hosting project contains the basics of a shell that can be used to host an Aurora project.
 
-# ContainerHosts
+# Containers
 
-The ContainerHosts folder contain different kinds of containers. Container hosts are used to display content in the UI. Different kinds of hosts display different kinds of content, Docking Containers, Toolbar Containers are all examples of Container Hosts.
+The Containers folder contain different kinds of containers. Containers are used to display content in the UI. Different kinds of hosts display different kinds of content, Docking Containers, Toolbar Containers are all examples of Container Hosts.
 
 # Samples
 
