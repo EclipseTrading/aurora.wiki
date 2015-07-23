@@ -15,8 +15,7 @@ To add a new module:
 3. Add a project reference in Aurora.DemoApp to Aurora.DemoApp.Module
 4. Load the module in the Bootstrapper
 Add the line: 
-    yield return typeof(Aurora.DemoApp.Module.ModuleBootstrapper);
+   ` yield return typeof(Aurora.DemoApp.Module.ModuleBootstrapper);`
 to the GetModules() method
-
 
 [Project Structure](Project-Structure)
