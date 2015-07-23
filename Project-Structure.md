@@ -1,6 +1,6 @@
 The Aurora Solution has the following folders:
 - Framework
-- ContainerHosts
+- Containers
 - Samples
 
 # Framework
